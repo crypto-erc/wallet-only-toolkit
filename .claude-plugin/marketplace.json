@@ -1,0 +1,12 @@
+{
+  "name": "wallet-only-toolkit",
+  "owner": { "name": "Wallet-Only Digital Goods", "email": "semsemhacker123@gmail.com" },
+  "plugins": [
+    {
+      "name": "wallet-only-toolkit",
+      "source": "./",
+      "description": "No-KYC wallet-only USDC income & x402 seller toolkit with 6 live MCP tools.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "wallet-only-toolkit",
+  "version": "1.0.0",
+  "description": "No-KYC wallet-only USDC income & x402 seller toolkit: 6 MCP tools for payout rails, 90-day sprints, seasonal demand, risk sizing, x402 checks and Cloudflare Worker store scaffolding.",
+  "author": { "name": "Wallet-Only Digital Goods", "email": "semsemhacker123@gmail.com" },
+  "homepage": "https://crypto-erc.github.io/2027-new-year-kit/",
+  "repository": "https://github.com/crypto-erc/wallet-only-toolkit",
+  "license": "MIT",
+  "keywords": ["x402", "usdc", "no-kyc", "wallet-only", "mcp", "digital-products"]
+}
