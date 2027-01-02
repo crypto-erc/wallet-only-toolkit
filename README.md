@@ -23,6 +23,6 @@ claude mcp add --transport http wallet-only https://wallet-only-store.x402-paywa
 
 ## Monetization
 - Paid MCP tool on **FiatDock** (`No-KYC Payout Rails Lookup`, $0.25/call, 100% to seller wallet).
-- Paid Claude Code plugin on **AgentStore** (`$5 one-time`, 80% to seller wallet) when their
-  publisher API is available; free listing + direct GitHub install always works.
-- Store: https://wallet-only-store.x402-paywall-kit.workers.dev
+- Paid bundle (`Wallet-Only Toolkit — Claude Code Plugin + 100-Method Dataset`, $19) on
+  **iamai.markets**, using the clean `/mcp/iamai` endpoint (strips seller links from tool output).
+- Direct x402 store: https://wallet-only-store.x402-paywall-kit.workers.dev
